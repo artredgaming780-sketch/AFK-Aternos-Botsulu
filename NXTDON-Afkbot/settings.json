@@ -1,13 +1,13 @@
 {
-  "name": "AFK Bot",
+  "name": "GAMERZ",
   "bot-account": {
     "username": "BOT01",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "afkbott.aternos.me",
-    "port": 63278,
+    "ip": "pmfh1.aternos.me",
+    "port": 19132,
     "version": "",
     "try-creative": false
   },
